@@ -1,6 +1,6 @@
 # yeoleobun/homebrew-tap
 
-Official Homebrew tap for [Quota](https://github.com/yeoleobun/Quota), [macos-use](https://github.com/yeoleobun/macos-use), [Grove](https://github.com/yeoleobun/Grove), [Sailor](https://github.com/yeoleobun/Sailor), and [Lollipop](https://github.com/yeoleobun/Lollipop).
+Official Homebrew tap for [Quota](https://github.com/yeoleobun/Quota), [macos-use](https://github.com/yeoleobun/macos-use), [Sailor](https://github.com/yeoleobun/Sailor), and [Lollipop](https://github.com/yeoleobun/Lollipop).
 
 ## Setup Tap
 
@@ -19,13 +19,6 @@ macos-use status
 ```
 
 ## Install Apps
-
-### Grove
-Lightweight native macOS dashboard for managing Git worktrees and local branches.
-
-```bash
-brew install --cask yeoleobun/tap/grove
-```
 
 ### Quota
 Menu bar indicator for OpenAI Codex and Google Antigravity subscription usage.
@@ -51,7 +44,6 @@ brew install --cask yeoleobun/tap/lollipop
 ## Upgrade
 
 ```bash
-brew upgrade --cask grove
 brew upgrade --cask quota
 brew upgrade --cask sailor
 brew upgrade --cask lollipop
