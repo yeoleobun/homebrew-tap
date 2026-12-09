@@ -1,6 +1,6 @@
 cask "sailor" do
-  version "0.1.4"
-  sha256 "72a93b29fe9123220dd75c6ea8b3649339a8ab072e5e46658abf1eff35410680"
+  version "0.1.5"
+  sha256 "41971f5896cbb395f07d9962f9ede22ae47026a615c6c545cdb1482bcb3a3b10"
 
   url "https://github.com/yeoleobun/Sailor/releases/download/v#{version}/Sailor-macos-arm64.zip"
   name "Sailor"
