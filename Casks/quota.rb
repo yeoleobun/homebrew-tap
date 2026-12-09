@@ -1,6 +1,6 @@
 cask "quota" do
-  version "0.3.2"
-  sha256 "96b424589fd837ed4a8aedfae6266a09c6504b045315f6a4d7efe965bd6ebde2"
+  version "0.4.0"
+  sha256 "cc6aa4d246c69d6556479ef7cdbfd352119a85b677f66c017aa5a14e30adbede"
 
   url "https://github.com/yeoleobun/Quota/releases/download/v#{version}/Quota-macos-arm64.zip"
   name "Quota"
